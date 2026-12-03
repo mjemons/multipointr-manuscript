@@ -1,0 +1,11 @@
+channels:
+   - conda-forge
+   - https://prefix.dev/almost-conductor
+   - bioconda
+dependencies:
+   - r-base=4.5.2
+   - r-dplyr
+   - r-ggplot2=4.0.2
+   - conda-forge::r-patchwork
+   - bioconda::bioconductor-icobra
+   - conda-forge::r-ggh4x
